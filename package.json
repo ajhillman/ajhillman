@@ -1,0 +1,21 @@
+{
+  "name": "ajhillman-profile-readme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Development tooling for the ajhillman GitHub profile README: GitHub-styled local preview, Markdown linting, and link checking.",
+  "type": "module",
+  "scripts": {
+    "preview": "node scripts/preview-server.mjs",
+    "lint": "markdownlint-cli2 \"README.md\"",
+    "lint:fix": "markdownlint-cli2 --fix \"README.md\"",
+    "check-links": "markdown-link-check --quiet --config .markdown-link-check.json README.md",
+    "check": "npm run lint && npm run check-links"
+  },
+  "devDependencies": {
+    "github-markdown-css": "^5.8.1",
+    "markdown-link-check": "^3.13.7",
+    "markdownlint-cli2": "^0.18.1",
+    "marked": "^15.0.7",
+    "marked-gfm-heading-id": "^4.1.1"
+  }
+}

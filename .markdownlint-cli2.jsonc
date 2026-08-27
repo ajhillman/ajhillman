@@ -1,0 +1,15 @@
+{
+  // Rule reference: https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+  "config": {
+    "default": true,
+    // Prose and long badge/link lines are expected in a profile README.
+    "MD013": false,
+    // Allow duplicate heading text if it ever occurs across sections.
+    "MD024": { "siblings_only": true },
+    // First line is the H1 title, not required to be a top-level heading only.
+    "MD041": true,
+    // Bare URLs are intentional in some contact lines.
+    "MD034": false
+  },
+  "globs": ["README.md"]
+}
