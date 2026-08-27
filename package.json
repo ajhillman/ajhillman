@@ -14,7 +14,7 @@
   "devDependencies": {
     "github-markdown-css": "^5.8.1",
     "markdown-link-check": "^3.13.7",
-    "markdownlint-cli2": "^0.18.1",
+    "markdownlint-cli2": "^0.23.2",
     "marked": "^15.0.7",
     "marked-gfm-heading-id": "^4.1.1"
   }
