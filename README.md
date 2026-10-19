@@ -1,53 +1,42 @@
 # Andrew Jonathan Hillman
 
-Principal, Hillman Ventures private family office. Dallas, Texas.
+Andrew Hillman, Dallas | Senior Paralegal | Healthcare Compliance Expert Witness, Retained Through Counsel | Healthcare Regulatory Education | ORCID and Zenodo Publications
 
-[![Website](https://img.shields.io/badge/Web-andrewhillmanrecord.com-1E3A8A?style=for-the-badge)](https://andrewhillmanrecord.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-andrew--hillman--dallas-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/andrew-hillman-dallas)
-[![X](https://img.shields.io/badge/X-@andrewhilltexas-000?style=for-the-badge&logo=x)](https://x.com/andrewhilltexas)
-[![Crunchbase](https://img.shields.io/badge/Crunchbase-Investor-146AFF?style=for-the-badge)](https://www.crunchbase.com/person/andrew-hillman-dallas)
+[![Website](https://img.shields.io/badge/Web-andrew--hillman.com-1E3A8A?style=for-the-badge)](https://andrew-hillman.com)
+[![X](https://img.shields.io/badge/X-@AndrewHillmanTX-000?style=for-the-badge&logo=x)](https://x.com/AndrewHillmanTX)
+[![Bluesky](https://img.shields.io/badge/Bluesky-andrewjhillman-0085FF?style=for-the-badge&logo=bluesky)](https://bsky.app/profile/andrewjhillman.bsky.social)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--5396--321X-A6CE39?style=for-the-badge&logo=orcid)](https://orcid.org/0009-0001-5396-321X)
 
 ---
 
 ## About
 
-I run Hillman Ventures, a Dallas, Texas based private family office founded in 1995. The fund invests in frontier biotech for inflammation, damaged tissue, and tumor-based cancers.
+I am a Dallas Senior Paralegal and healthcare compliance expert witness. Counsel retains me in writing, in federal matters nationwide. I am not an attorney, and I do not give legal advice.
 
-I also serve as a senior paralegal and investigator at a Dallas private law firm focused on healthcare compliance and FDA regulatory matters. I work as an expert witness on healthcare compliance, hospital operations, and healthcare finance.
+My testimony draws on three decades of building and operating FDA-regulated healthcare companies: surgical hospitals, ambulatory surgery centers, clinical laboratories, pharmacies, and device companies. I no longer own or operate those facilities.
 
-I founded the [Andrew Hillman Scholarship for Entrepreneurs](https://andrewhillmanscholarship.com) in 2020 and the [Andrew Hillman Grant for Biotech](https://andrewhillmangrant.com) in 2026. Both are annual one thousand dollar awards funded from personal savings.
+## What I cover for counsel
 
-Complete public record with primary sources at [andrewhillmanrecord.com](https://andrewhillmanrecord.com).
+- Stark Law, Anti-Kickback Statute, and HIPAA compliance
+- FDA enforcement and regulatory pathway questions
+- Hospital, ASC, laboratory, and pharmacy operations
+- Internal investigations, document review, and expert-report support
 
-## Focus areas
+Healthcare operators who need compliance help come to me through their own counsel.
 
-- Frontier biotech investing at the family office level
-- Inflammation, tissue repair, oncology as the three research priorities
-- FDA regulatory pathway strategy and compliance
-- Federal healthcare statute analysis (Anti-Kickback Statute, Stark Law, HIPAA)
-- Federal class action plaintiff strategy (Hillman v. Ringleader Digital, Levine v. Google)
+## Healthcare regulatory education
 
-## Career highlights
+I publish on FDA pathways, compliance patterns, and enforcement trends. My research sits on Zenodo with permanent DOIs, linked to ORCID [0009-0001-5396-321X](https://orcid.org/0009-0001-5396-321X). [The Hillman Letter](https://thehillmanletter.substack.com/) on Substack carries weekly long-form essays.
 
-- Three decades operating FDA-regulated healthcare ventures
-- Co-founded Bone Solutions Inc. (FDA 510(k) cleared orthobiologics, divested 2021)
-- Federal class action plaintiff in Hillman v. Ringleader Digital, settled with industry-side reform on covert HTML5 mobile tracking, cited in American Inns of Court December 2014 Cyber Security CLE curriculum
-- Federal class action plaintiff in Levine et al. v. Google, Inc. (N.D. Cal.)
-- Established the Andrew Hillman Family Room at the Lamplighter School in Dallas with a three hundred thousand dollar family gift supporting robotics instruction
+## Hillman Ventures
 
-## Education
+I also lead Hillman Ventures, a private family office founded in 1995.
 
-- Harvard University
-- Southern Methodist University Cox School of Business
-- Dallas College
-- Highland Park High School, University Park, Texas
+## Contact
 
-## Get in touch
-
-- Press: press@andrewhillmanrecord.com
-- Speaking and podcast bookings: through the contact form at andrewhillman.org
-- Scholarship and Grant inquiries: andrewhillmanscholarship.com and andrewhillmangrant.com
+To retain me as an expert witness, counsel should reach out in writing. Biography, CV, and publications: [andrew-hillman.com](https://andrew-hillman.com).
 
 ---
 
-Last updated 2026-06-02. Complete public record at https://andrewhillmanrecord.com.
+Content is educational and is not legal advice. Last updated 2026-10-18. LinkedIn: https://www.linkedin.com/in/andrew-hillman-dallas
