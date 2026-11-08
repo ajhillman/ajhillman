@@ -1,0 +1,15 @@
+{
+  // Markdown lint configuration for the profile README.
+  // See https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+  "config": {
+    "default": true,
+    // Profile READMEs use badge images and long descriptive lines; do not
+    // enforce a hard line-length limit.
+    "MD013": false,
+    // Allow inline HTML (badges, alignment) which is common on GitHub profiles.
+    "MD033": false,
+    // The document intentionally starts with an H1 title.
+    "MD041": true
+  },
+  "globs": ["../../README.md"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Profile README",
+  "install": "cd .cursor/tools && npm ci",
+  "terminals": [
+    {
+      "name": "readme-preview",
+      "command": "cd .cursor/tools && npm run preview"
+    }
+  ],
+  "ports": [
+    {
+      "name": "README preview",
+      "port": 4100
+    }
+  ]
+}
