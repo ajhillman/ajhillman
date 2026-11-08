@@ -1,0 +1,21 @@
+{
+  "timeout": "20s",
+  "retryOn429": true,
+  "retryCount": 3,
+  "fallbackRetryDelay": "30s",
+  "aliveStatusCodes": [200, 206, 301, 302, 307, 308],
+  "ignorePatterns": [
+    {
+      "comment": "Crunchbase walls automated requests with 403 (bot block), not a dead link.",
+      "pattern": "^https://www\\.crunchbase\\.com/"
+    }
+  ],
+  "httpHeaders": [
+    {
+      "urls": ["https://"],
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (compatible; markdown-link-check; profile-readme-ci)"
+      }
+    }
+  ]
+}
